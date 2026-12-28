@@ -1,0 +1,10 @@
+{
+  "schema": 2,
+  "revision": 11,
+  "createdAt": "2026-12-28T15:46:04Z",
+  "minRenderer": 1,
+  "disabledSoundIds": [],
+  "disabledWorldIds": [],
+  "sounds": "revisions/11/sounds.json",
+  "worlds": "revisions/11/worlds.json"
+}

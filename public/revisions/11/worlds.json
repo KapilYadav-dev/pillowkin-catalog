@@ -1,0 +1,60 @@
+{
+  "schema": 2,
+  "revision": 11,
+  "createdAt": "2026-12-28T15:46:04Z",
+  "worlds": [
+    {
+      "id": "dw_fuji_blossom_garden",
+      "createdAt": "2026-12-28T15:46:04Z",
+      "title": "Fuji Blossom Garden",
+      "description": "A snowy mountain towers over a calm river, cherry blossoms, a vermilion bridge and a peaceful torii gate.",
+      "template": "coast",
+      "tier": "free",
+      "mix": {
+        "da_yamanaka_river": 68,
+        "da_bamboo_grove": 45
+      },
+      "terrain": {
+        "sha256": "77866d4c8c538a762d5b7bea0f02975dd4065de0f2b591b035651a82b5f83b8d",
+        "bytes": 120228,
+        "ext": "webp"
+      },
+      "inheritEffects": false,
+      "props": [],
+      "effects": [
+        {
+          "type": "river",
+          "x": 0.63755,
+          "y": 0.38124,
+          "rx": 0.01453,
+          "ry": 0.01429,
+          "sound": "da_yamanaka_river"
+        },
+        {
+          "type": "river",
+          "x": 0.51373,
+          "y": 0.49107,
+          "rx": 0.02616,
+          "ry": 0.02143,
+          "sound": "da_yamanaka_river"
+        },
+        {
+          "type": "river",
+          "x": 0.28643,
+          "y": 0.68573,
+          "rx": 0.03197,
+          "ry": 0.02411,
+          "sound": "da_yamanaka_river"
+        },
+        {
+          "type": "birds",
+          "x": 0.355,
+          "y": 0.353,
+          "rx": 0.032,
+          "ry": 0.017,
+          "sound": "da_bamboo_grove"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+Pillowkin — Fuji Blossom Garden
+
+Original scene artwork: generated specifically for this Pillowkin world; no external asset photos.
+
+Audio: real field recordings, not AI generated. Each recording is offered by its uploader under CC0 1.0 Universal, permitting commercial use, modification and redistribution. CC0 does not require attribution, but we credit both creators voluntarily.
+CC0: https://creativecommons.org/publicdomain/zero/1.0/
+
+da_yamanaka_river — Forest, river, and birds by bagustris
+Location: Yamanaka area, Kaga City, Ishikawa, Japan
+Source: https://freesound.org/people/bagustris/sounds/508440/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Official acquired HQ preview: https://cdn.freesound.org/previews/508/508440_4577213-hq.mp3
+Acquired MP3 SHA-256: b8b0b364d496d2b19e5d1a1e1e7938f994341b619ca0ad36873e9f42df9b1d7a
+Encoded Ogg SHA-256: c0b9a5bf673ab872cc015aed2dca460350fcba8b8a6488a85b447d84fa2aad8e
+Changes: selected 15.0–69.5 seconds; 17.37 dB gain, peak protection, 1.25-second loop crossfade; 48 kHz stereo Vorbis.
+
+da_bamboo_grove — Birds, wind through bamboo and a little waterstream - Japan - Binaural by tomasloos
+Location: Tottori Prefecture, Japan
+Source: https://freesound.org/people/tomasloos/sounds/843520/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Official acquired HQ preview: https://cdn.freesound.org/previews/843/843520_1680683-hq.mp3
+Acquired MP3 SHA-256: 4b73d8d77a459322794a9d5d00c81b00ea083ca990fd664713f8934c10c3d299
+Encoded Ogg SHA-256: 160e3642a1eb0994a0dd3da82e9b97917ea8ae025d7950ab514c80c20047608a
+Changes: selected 40.0–203.0 seconds; 24.18 dB gain, peak protection, 1.25-second loop crossfade; 48 kHz stereo Vorbis.
+
