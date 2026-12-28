@@ -1,0 +1,49 @@
+{
+  "schema": 2,
+  "revision": 13,
+  "createdAt": "2026-12-28T19:00:29Z",
+  "sounds": [
+    {
+      "id": "da_yamanaka_river",
+      "createdAt": "2026-12-28T15:46:04Z",
+      "title": "Yamanaka River",
+      "description": "Real forest, flowing river and birds recorded in Ishikawa, Japan by bagustris (CC0 1.0).",
+      "group": "Nature",
+      "icon": "waves",
+      "playback": "loop",
+      "file": {
+        "sha256": "c0b9a5bf673ab872cc015aed2dca460350fcba8b8a6488a85b447d84fa2aad8e",
+        "bytes": 936268,
+        "ext": "ogg"
+      }
+    },
+    {
+      "id": "da_bamboo_grove",
+      "createdAt": "2026-12-28T15:46:04Z",
+      "title": "Bamboo grove hush",
+      "description": "Real binaural birds, breeze and a stream beside bamboo in Tottori, Japan by tomasloos (CC0 1.0).",
+      "group": "Nature",
+      "icon": "trees",
+      "playback": "loop",
+      "file": {
+        "sha256": "160e3642a1eb0994a0dd3da82e9b97917ea8ae025d7950ab514c80c20047608a",
+        "bytes": 2782087,
+        "ext": "ogg"
+      }
+    },
+    {
+      "id": "da_brooklyn_distant_horn",
+      "createdAt": "2026-12-28T17:08:15Z",
+      "title": "Distant Brooklyn horn",
+      "description": "Real distant car horn on a Williamsburg street by Brett+Butter (CC0 1.0). Optional; low volume recommended.",
+      "group": "City",
+      "icon": "train",
+      "playback": "loop",
+      "file": {
+        "sha256": "0a8f04d2b167fe81c3f2422f7f649db0cc66390a8f33e4949a5992903431facf",
+        "bytes": 152911,
+        "ext": "ogg"
+      }
+    }
+  ]
+}

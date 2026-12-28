@@ -36,3 +36,10 @@ Official acquired HQ preview: https://cdn.freesound.org/previews/553/553149_6838
 Acquired preview SHA-256: 31ba286e8b6af7c08b00a23d9a4484d1990dd34dcf6591ef53699454283af22f
 Encoded Ogg SHA-256: 0a8f04d2b167fe81c3f2422f7f649db0cc66390a8f33e4949a5992903431facf
 Changes: -6 dB attenuation; short fade at start and end; 48 kHz stereo Vorbis. The acquired preview is not the login-gated original master. Explicitly optional; not in the world's default mix.
+
+
+Santa's snowy cabin (revision 13)
+Original alpine cabin terrain and separate traditional folkloric Santa sprite generated for Pillowkin. Both are custom transparent WebP assets, with renderer-2 authored path animation and reactive weather. No imported character assets or third-party marks.
+Terrain SHA-256: 4fe20ec186a8e443695f9cb0d4152034c07701f67a1e4d8507ced40d8371db05 (185,644 bytes)
+Santa sprite SHA-256: e7dd5deb5470b3483a2d87642ab02585e5e5c4be2ea4dfb91e0f613c9276e1c3 (44,086 bytes)
+References existing free bundled sounds snow (Soft snowfall), winter (Winter breeze), fire (Woodland campfire). Existing app recording credits apply. No audio bytes are republished or added by this revision.
