@@ -1,0 +1,208 @@
+{
+  "schema": 2,
+  "revision": 12,
+  "createdAt": "2026-12-28T17:08:15Z",
+  "worlds": [
+    {
+      "id": "dw_fuji_blossom_garden",
+      "createdAt": "2026-12-28T15:46:04Z",
+      "title": "Fuji Blossom Garden",
+      "description": "A snowy mountain towers over a calm river, cherry blossoms, a vermilion bridge and a peaceful torii gate.",
+      "template": "coast",
+      "tier": "free",
+      "mix": {
+        "da_yamanaka_river": 68,
+        "da_bamboo_grove": 45
+      },
+      "terrain": {
+        "sha256": "77866d4c8c538a762d5b7bea0f02975dd4065de0f2b591b035651a82b5f83b8d",
+        "bytes": 120228,
+        "ext": "webp"
+      },
+      "inheritEffects": false,
+      "props": [],
+      "effects": [
+        {
+          "type": "river",
+          "x": 0.63755,
+          "y": 0.38124,
+          "rx": 0.01453,
+          "ry": 0.01429,
+          "sound": "da_yamanaka_river"
+        },
+        {
+          "type": "river",
+          "x": 0.51373,
+          "y": 0.49107,
+          "rx": 0.02616,
+          "ry": 0.02143,
+          "sound": "da_yamanaka_river"
+        },
+        {
+          "type": "river",
+          "x": 0.28643,
+          "y": 0.68573,
+          "rx": 0.03197,
+          "ry": 0.02411,
+          "sound": "da_yamanaka_river"
+        },
+        {
+          "type": "birds",
+          "x": 0.355,
+          "y": 0.353,
+          "rx": 0.032,
+          "ry": 0.017,
+          "sound": "da_bamboo_grove"
+        }
+      ]
+    },
+    {
+      "id": "dw_manhattan_evening",
+      "createdAt": "2026-12-28T17:08:15Z",
+      "title": "Manhattan street",
+      "description": "A tiny Manhattan crossroads with yellow taxis, glowing shopfronts and changing traffic signals.",
+      "tier": "free",
+      "template": "coast",
+      "mix": {
+        "user_traffic": 48,
+        "user_crowd": 28
+      },
+      "coreSounds": [
+        "user_traffic",
+        "user_crowd"
+      ],
+      "environment": "outdoor",
+      "priority": 12,
+      "terrain": {
+        "sha256": "9696b67102ba282b313d67a7ad6c10c349c959068205f4ba4e8bd623b29e6af5",
+        "bytes": 178262,
+        "ext": "webp"
+      },
+      "inheritEffects": false,
+      "ambientWeather": [
+        "rain",
+        "wind",
+        "snow"
+      ],
+      "props": [
+        {
+          "id": "taxi_northeast",
+          "x": 0.269351,
+          "y": 0.557724,
+          "w": 0.090844,
+          "h": 0.10221,
+          "motion": "path",
+          "sound": "user_traffic",
+          "path": [
+            [
+              0.269351,
+              0.557724
+            ],
+            [
+              0.531854,
+              0.464398
+            ],
+            [
+              0.269351,
+              0.557724
+            ]
+          ],
+          "pathMode": "loop",
+          "periodMs": 15700,
+          "visibleWhenActive": true,
+          "file": {
+            "sha256": "2a543ac688ca80fb720783d25ca3850054e1ff85b15c1fe510f689fcaf09d696",
+            "bytes": 25760,
+            "ext": "webp"
+          }
+        },
+        {
+          "id": "taxi_southwest",
+          "x": 0.716491,
+          "y": 0.509953,
+          "w": 0.090844,
+          "h": 0.107611,
+          "motion": "path",
+          "sound": "user_traffic",
+          "path": [
+            [
+              0.716491,
+              0.509953
+            ],
+            [
+              0.407977,
+              0.641334
+            ],
+            [
+              0.716491,
+              0.509953
+            ]
+          ],
+          "pathMode": "loop",
+          "periodMs": 18300,
+          "visibleWhenActive": true,
+          "file": {
+            "sha256": "234ffec80a06efa2325a8b8d8f852486fb96131935835bb8c89d3e9bdc4e1172",
+            "bytes": 26968,
+            "ext": "webp"
+          }
+        },
+        {
+          "id": "signal_1",
+          "x": 0.450744,
+          "y": 0.429217,
+          "w": 0.039523,
+          "h": 0.110541,
+          "motion": "frames",
+          "sound": "user_traffic",
+          "periodMs": 8900,
+          "file": {
+            "sha256": "fb971f115cac55b990cc5c31b48d0babd0e5bf1f4206981aaa2c7919720c38ae",
+            "bytes": 2302,
+            "ext": "webp"
+          },
+          "frames": [
+            {
+              "sha256": "f5ab7a1033d0bacf891c8cf2564ad86469827ec24f835d31dd7b2c2661ee6b75",
+              "bytes": 2294,
+              "ext": "webp"
+            },
+            {
+              "sha256": "a50f024c7d428cbf7af3a86d421d0e5f471c9f3b0bc86d5b23f4d17acea5315a",
+              "bytes": 2292,
+              "ext": "webp"
+            }
+          ]
+        },
+        {
+          "id": "signal_2",
+          "x": 0.620633,
+          "y": 0.442808,
+          "w": 0.039523,
+          "h": 0.110541,
+          "motion": "frames",
+          "sound": "user_traffic",
+          "periodMs": 8900,
+          "file": {
+            "sha256": "fb971f115cac55b990cc5c31b48d0babd0e5bf1f4206981aaa2c7919720c38ae",
+            "bytes": 2302,
+            "ext": "webp"
+          },
+          "frames": [
+            {
+              "sha256": "f5ab7a1033d0bacf891c8cf2564ad86469827ec24f835d31dd7b2c2661ee6b75",
+              "bytes": 2294,
+              "ext": "webp"
+            },
+            {
+              "sha256": "a50f024c7d428cbf7af3a86d421d0e5f471c9f3b0bc86d5b23f4d17acea5315a",
+              "bytes": 2292,
+              "ext": "webp"
+            }
+          ]
+        }
+      ],
+      "effects": []
+    }
+  ]
+}

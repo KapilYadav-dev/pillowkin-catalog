@@ -2,7 +2,7 @@
 
 Pillowkin's public, read-only catalog and redistributable remote media. This is intentionally separate from the private Android application source and built-in asset library.
 
-Current initial snapshot: **revision 11 · Fuji Blossom Garden**, with two separately selectable real CC0 nature recordings from Japan and one original transparent terrain illustration. The complete remote-only scene requires 3,838,583 media bytes. See [recording credits and provenance](public/CREDITS.txt). CC0 recordings remain available under their source terms; we do not claim exclusive copyright in them.
+Current snapshot: **revision 12 · Fuji Blossom Garden and Manhattan street**. Fuji retains both independently selectable CC0 Japanese field recordings and its original remote terrain (3,838,583 bytes). Manhattan uses original animated terrain/vehicle/signal artwork (237,878 media bytes), built-in free traffic/crowd sound IDs, and an independently downloadable real CC0 Brooklyn horn (152,911 bytes). No built-in recordings are republished here. Revision 12 requires renderer 2; clients below that renderer retain their last compatible cached snapshot. All previous immutable revision files remain available. See [recording credits and provenance](public/CREDITS.txt). CC0 recordings remain available under their source terms; we do not claim exclusive copyright in them.
 
 ## Hosting
 
