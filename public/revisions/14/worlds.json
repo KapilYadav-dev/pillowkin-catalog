@@ -1,0 +1,401 @@
+{
+  "schema": 2,
+  "revision": 14,
+  "createdAt": "2026-12-29T08:47:51Z",
+  "worlds": [
+    {
+      "id": "dw_fuji_blossom_garden",
+      "createdAt": "2026-12-28T15:46:04Z",
+      "title": "Fuji Blossom Garden",
+      "description": "A snowy mountain towers over a calm river, cherry blossoms, a vermilion bridge and a peaceful torii gate.",
+      "template": "coast",
+      "tier": "free",
+      "mix": {
+        "da_yamanaka_river": 68,
+        "da_bamboo_grove": 45
+      },
+      "terrain": {
+        "sha256": "77866d4c8c538a762d5b7bea0f02975dd4065de0f2b591b035651a82b5f83b8d",
+        "bytes": 120228,
+        "ext": "webp"
+      },
+      "inheritEffects": false,
+      "props": [],
+      "effects": [
+        {
+          "type": "river",
+          "x": 0.63755,
+          "y": 0.38124,
+          "rx": 0.01453,
+          "ry": 0.01429,
+          "sound": "da_yamanaka_river"
+        },
+        {
+          "type": "river",
+          "x": 0.51373,
+          "y": 0.49107,
+          "rx": 0.02616,
+          "ry": 0.02143,
+          "sound": "da_yamanaka_river"
+        },
+        {
+          "type": "river",
+          "x": 0.28643,
+          "y": 0.68573,
+          "rx": 0.03197,
+          "ry": 0.02411,
+          "sound": "da_yamanaka_river"
+        },
+        {
+          "type": "birds",
+          "x": 0.355,
+          "y": 0.353,
+          "rx": 0.032,
+          "ry": 0.017,
+          "sound": "da_bamboo_grove"
+        }
+      ]
+    },
+    {
+      "id": "dw_manhattan_evening",
+      "createdAt": "2026-12-28T17:08:15Z",
+      "title": "Manhattan street",
+      "description": "A tiny Manhattan crossroads with yellow taxis, glowing shopfronts and changing traffic signals.",
+      "tier": "free",
+      "template": "coast",
+      "mix": {
+        "user_traffic": 48,
+        "user_crowd": 28
+      },
+      "coreSounds": [
+        "user_traffic",
+        "user_crowd"
+      ],
+      "environment": "outdoor",
+      "priority": 12,
+      "terrain": {
+        "sha256": "9696b67102ba282b313d67a7ad6c10c349c959068205f4ba4e8bd623b29e6af5",
+        "bytes": 178262,
+        "ext": "webp"
+      },
+      "inheritEffects": false,
+      "ambientWeather": [
+        "rain",
+        "wind",
+        "snow"
+      ],
+      "props": [
+        {
+          "id": "taxi_northeast",
+          "x": 0.269351,
+          "y": 0.557724,
+          "w": 0.090844,
+          "h": 0.10221,
+          "motion": "path",
+          "sound": "user_traffic",
+          "path": [
+            [
+              0.269351,
+              0.557724
+            ],
+            [
+              0.531854,
+              0.464398
+            ],
+            [
+              0.269351,
+              0.557724
+            ]
+          ],
+          "pathMode": "loop",
+          "periodMs": 15700,
+          "visibleWhenActive": true,
+          "file": {
+            "sha256": "2a543ac688ca80fb720783d25ca3850054e1ff85b15c1fe510f689fcaf09d696",
+            "bytes": 25760,
+            "ext": "webp"
+          }
+        },
+        {
+          "id": "taxi_southwest",
+          "x": 0.716491,
+          "y": 0.509953,
+          "w": 0.090844,
+          "h": 0.107611,
+          "motion": "path",
+          "sound": "user_traffic",
+          "path": [
+            [
+              0.716491,
+              0.509953
+            ],
+            [
+              0.407977,
+              0.641334
+            ],
+            [
+              0.716491,
+              0.509953
+            ]
+          ],
+          "pathMode": "loop",
+          "periodMs": 18300,
+          "visibleWhenActive": true,
+          "file": {
+            "sha256": "234ffec80a06efa2325a8b8d8f852486fb96131935835bb8c89d3e9bdc4e1172",
+            "bytes": 26968,
+            "ext": "webp"
+          }
+        },
+        {
+          "id": "signal_1",
+          "x": 0.450744,
+          "y": 0.429217,
+          "w": 0.039523,
+          "h": 0.110541,
+          "motion": "frames",
+          "sound": "user_traffic",
+          "periodMs": 8900,
+          "file": {
+            "sha256": "fb971f115cac55b990cc5c31b48d0babd0e5bf1f4206981aaa2c7919720c38ae",
+            "bytes": 2302,
+            "ext": "webp"
+          },
+          "frames": [
+            {
+              "sha256": "f5ab7a1033d0bacf891c8cf2564ad86469827ec24f835d31dd7b2c2661ee6b75",
+              "bytes": 2294,
+              "ext": "webp"
+            },
+            {
+              "sha256": "a50f024c7d428cbf7af3a86d421d0e5f471c9f3b0bc86d5b23f4d17acea5315a",
+              "bytes": 2292,
+              "ext": "webp"
+            }
+          ]
+        },
+        {
+          "id": "signal_2",
+          "x": 0.620633,
+          "y": 0.442808,
+          "w": 0.039523,
+          "h": 0.110541,
+          "motion": "frames",
+          "sound": "user_traffic",
+          "periodMs": 8900,
+          "file": {
+            "sha256": "fb971f115cac55b990cc5c31b48d0babd0e5bf1f4206981aaa2c7919720c38ae",
+            "bytes": 2302,
+            "ext": "webp"
+          },
+          "frames": [
+            {
+              "sha256": "f5ab7a1033d0bacf891c8cf2564ad86469827ec24f835d31dd7b2c2661ee6b75",
+              "bytes": 2294,
+              "ext": "webp"
+            },
+            {
+              "sha256": "a50f024c7d428cbf7af3a86d421d0e5f471c9f3b0bc86d5b23f4d17acea5315a",
+              "bytes": 2292,
+              "ext": "webp"
+            }
+          ]
+        }
+      ],
+      "effects": []
+    },
+    {
+      "id": "dw_santas_snowy_cabin",
+      "createdAt": "2026-12-28T19:00:29Z",
+      "title": "Santa's snowy cabin",
+      "description": "Santa follows a quiet snowy path beside a glowing alpine cabin and Christmas tree.",
+      "tier": "free",
+      "template": "coast",
+      "mix": {
+        "snow": 62,
+        "winter": 30,
+        "fire": 22
+      },
+      "coreSounds": [
+        "snow",
+        "winter",
+        "fire"
+      ],
+      "priority": 11,
+      "environment": "outdoor",
+      "terrain": {
+        "sha256": "4fe20ec186a8e443695f9cb0d4152034c07701f67a1e4d8507ced40d8371db05",
+        "bytes": 185644,
+        "ext": "webp"
+      },
+      "inheritEffects": false,
+      "ambientWeather": [
+        "rain",
+        "wind",
+        "snow"
+      ],
+      "props": [
+        {
+          "id": "santa_stroll",
+          "x": 0.452891,
+          "y": 0.4468,
+          "w": 0.074219,
+          "h": 0.16,
+          "motion": "path",
+          "sound": "snow",
+          "path": [
+            [
+              0.452891,
+              0.4468
+            ],
+            [
+              0.452891,
+              0.4848
+            ],
+            [
+              0.522891,
+              0.5248
+            ],
+            [
+              0.572891,
+              0.5748
+            ],
+            [
+              0.562891,
+              0.6198
+            ],
+            [
+              0.502891,
+              0.6698
+            ],
+            [
+              0.462891,
+              0.6948
+            ]
+          ],
+          "pathMode": "pingpong",
+          "periodMs": 27000,
+          "visibleWhenActive": false,
+          "file": {
+            "sha256": "e7dd5deb5470b3483a2d87642ab02585e5e5c4be2ea4dfb91e0f613c9276e1c3",
+            "bytes": 44086,
+            "ext": "webp"
+          }
+        }
+      ],
+      "effects": [
+        {
+          "type": "airflow",
+          "x": 0.666,
+          "y": 0.175,
+          "rx": 0.04,
+          "ry": 0.06,
+          "sound": "fire"
+        }
+      ]
+    },
+    {
+      "id": "dw_moonlit_graveyard",
+      "createdAt": "2026-12-29T08:47:51Z",
+      "title": "Moonlit Graveyard",
+      "description": "Amber lanterns trace a sleepy cemetery path as a gentle ghost drifts through the moonlit garden.",
+      "tier": "free",
+      "template": "coast",
+      "mix": {
+        "wind": 28,
+        "crickets": 22,
+        "user_owls": 14,
+        "rain": 18
+      },
+      "coreSounds": [
+        "wind",
+        "crickets",
+        "user_owls"
+      ],
+      "priority": 9,
+      "environment": "outdoor",
+      "terrain": {
+        "sha256": "09ed3542a73dcd414f114415c4b0e9d0f2ac7db2717ddd6dc7a4d6c79b3e8d90",
+        "bytes": 132448,
+        "ext": "webp"
+      },
+      "inheritEffects": false,
+      "ambientWeather": [
+        "rain",
+        "wind",
+        "snow"
+      ],
+      "props": [
+        {
+          "id": "sleepy_ghost",
+          "x": 0.492,
+          "y": 0.53,
+          "w": 0.082,
+          "h": 0.148589,
+          "motion": "path",
+          "sound": "wind",
+          "path": [
+            [
+              0.492,
+              0.53
+            ],
+            [
+              0.535,
+              0.501
+            ],
+            [
+              0.55,
+              0.468
+            ],
+            [
+              0.526,
+              0.425
+            ],
+            [
+              0.489,
+              0.44
+            ],
+            [
+              0.445,
+              0.495
+            ],
+            [
+              0.45,
+              0.545
+            ],
+            [
+              0.492,
+              0.53
+            ]
+          ],
+          "pathMode": "loop",
+          "periodMs": 30000,
+          "visibleWhenActive": false,
+          "file": {
+            "sha256": "b7846cb9d45bef7a2f61d976fbcdedb253176282c880b4fa4cb25f9775ef10bb",
+            "bytes": 11076,
+            "ext": "webp"
+          }
+        }
+      ],
+      "effects": [
+        {
+          "type": "crickets",
+          "x": 0.293,
+          "y": 0.605,
+          "rx": 0.055,
+          "ry": 0.048,
+          "sound": "crickets"
+        },
+        {
+          "type": "crickets",
+          "x": 0.651,
+          "y": 0.688,
+          "rx": 0.055,
+          "ry": 0.045,
+          "sound": "crickets"
+        }
+      ]
+    }
+  ]
+}
